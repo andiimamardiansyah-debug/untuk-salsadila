@@ -203,10 +203,15 @@
         if ('scrollRestoration' in history) {
             history.scrollRestoration = 'manual';
         }
+        // Hapus #tengah dari link jika terbawa
+        if (window.location.hash) {
+            history.replaceState(null, '', window.location.pathname + window.location.search);
+        }
+        // Paksa posisi scroll ke paling atas (0, 0) tanpa animasi
+        window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
         window.addEventListener('load', function() {
-            window.scrollTo(0, 0);
+            window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
         });
     </script>
-
 </body>
 </html>
