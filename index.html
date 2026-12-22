@@ -190,7 +190,6 @@
     <!-- Bagian 3: Kejutan Gambar -->
     <section class="kejutan">
         <div class="polaroid">
-            <!-- Ganti "nama_gambar.jpg" dengan nama file gambar kamu -->
             <img src="menarik.jpg" alt="menarik">
             <div class="caption">
                 <strong>Catatan:</strong> Udah dibaca kan? Selamat Pagi! Jangan lupa senyum hari ini.
@@ -198,6 +197,16 @@
         </div>
         <p class="footer-note">— dibuat iseng tapi niat.</p>
     </section>
+
+    <!-- Script biar pas dibuka di HP selalu mulai dari paling atas -->
+    <script>
+        if ('scrollRestoration' in history) {
+            history.scrollRestoration = 'manual';
+        }
+        window.addEventListener('load', function() {
+            window.scrollTo(0, 0);
+        });
+    </script>
 
 </body>
 </html>
