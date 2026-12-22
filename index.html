@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Untuk Salsadila</title>
+    <!-- Font modern biar gak polos -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            margin: 0;
+            background-color: #f4efe6;
+            /* Motif titik halus ala kertas sketsa */
+            background-image: radial-gradient(#c7bfb1 1px, transparent 1px);
+            background-size: 24px 24px;
+            color: #181818;
+            font-family: 'Space Grotesk', sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* Bagian Pembuka */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 30px 20px;
+            text-align: center;
+            position: relative;
+        }
+
+        .badge {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.85rem;
+            background-color: #ffde59;
+            border: 2px solid #181818;
+            padding: 6px 14px;
+            margin-bottom: 24px;
+            box-shadow: 4px 4px 0px #181818;
+            transform: rotate(-2deg);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.8rem, 8vw, 5.5rem);
+            line-height: 1;
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: -2px;
+        }
+
+        .hero h1 span {
+            color: #ff5757;
+            display: inline-block;
+        }
+
+        .subtitle {
+            font-family: 'Space Mono', monospace;
+            font-size: 1rem;
+            margin-top: 22px;
+            color: #444;
+            max-width: 400px;
+        }
+
+        .btn-scroll {
+            margin-top: 40px;
+            display: inline-block;
+            text-decoration: none;
+            color: #181818;
+            background: #fff;
+            border: 2px solid #181818;
+            padding: 12px 24px;
+            font-family: 'Space Mono', monospace;
+            font-weight: 700;
+            font-size: 0.9rem;
+            box-shadow: 5px 5px 0px #181818;
+            transition: transform 0.15s ease, box-shadow 0.15s ease;
+        }
+
+        .btn-scroll:hover {
+            transform: translate(2px, 2px);
+            box-shadow: 3px 3px 0px #181818;
+            background: #a3f7bf;
+        }
+
+        /* Jeda Tengah */
+        .jeda {
+            height: 75vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            font-family: 'Space Mono', monospace;
+            font-size: 0.95rem;
+            color: #555;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .garis-putus {
+            width: 2px;
+            height: 80px;
+            border-left: 2px dashed #181818;
+        }
+
+        /* Bagian Paling Bawah (Foto Kejutan) */
+        .kejutan {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 60px 20px 90px;
+        }
+
+        .polaroid {
+            background: #fff;
+            border: 3px solid #181818;
+            padding: 14px 14px 28px 14px;
+            box-shadow: 10px 10px 0px #181818;
+            max-width: 390px;
+            width: 100%;
+            transform: rotate(-1.5deg);
+            transition: transform 0.25s ease;
+        }
+
+        .polaroid:hover {
+            transform: rotate(0deg) scale(1.02);
+        }
+
+        .polaroid img {
+            width: 100%;
+            display: block;
+            border: 2px solid #181818;
+        }
+
+        .caption {
+            font-family: 'Space Mono', monospace;
+            font-size: 0.95rem;
+            margin-top: 16px;
+            text-align: left;
+            color: #181818;
+            line-height: 1.4;
+        }
+
+        .caption strong {
+            background: #ffde59;
+            padding: 1px 5px;
+        }
+
+        .footer-note {
+            margin-top: 40px;
+            font-family: 'Space Mono', monospace;
+            font-size: 0.8rem;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Bagian 1: Pembuka -->
+    <section class="hero">
+        <div class="badge">Pesan Khusus // No. 01</div>
+        <h1>HALO<br><span>SALSADILA.</span></h1>
+        <p class="subtitle">Cuma mau ngasih tahu satu hal penting. Coba scroll pelan-pelan ke bawah.</p>
+        <a href="#tengah" class="btn-scroll">Scroll ke bawah ↓</a>
+    </section>
+
+    <!-- Bagian 2: Jeda Biar Penasaran -->
+    <section class="jeda" id="tengah">
+        <div class="garis-putus"></div>
+        <p>Sabar... terusin dikit lagi.</p>
+        <div class="garis-putus"></div>
+        <p>Dikit lagi sampai paling bawah ↓</p>
+    </section>
+
+    <!-- Bagian 3: Kejutan Gambar -->
+    <section class="kejutan">
+        <div class="polaroid">
+            <!-- Ganti "nama_gambar.jpg" dengan nama file gambar kamu -->
+            <img src="menarik.jpg" alt="menarik">
+            <div class="caption">
+                <strong>Catatan:</strong> Udah dibaca kan? Selamat Pagi! Jangan lupa senyum hari ini.
+            </div>
+        </div>
+        <p class="footer-note">— dibuat iseng tapi niat.</p>
+    </section>
+
+</body>
+</html>
